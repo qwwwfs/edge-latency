@@ -29,3 +29,15 @@ Each capture contains 538 frames. Cells show median / p95 in milliseconds. The l
 | RK3588S | 9.588 / 18.173 | 28.685 / 38.068 | 11.224 / 14.580 | 50.086 / 68.324 |
 
 The largest median stage differs between the two traces. For a follow-up, time image conversion and resizing separately on QCS6490 and separate runtime submission from completion on RK3588S. Input equivalence, warm-up and synchronization were not recorded here. These captures do not support a device ranking. Only aggregate measurements are included.
+
+## Check the sample output
+
+Running the analyzer on the three synthetic frames in `example.csv` produces the following report. With only three frames, the nearest-rank p95 is the largest observation in each column.
+
+~~~csv
+stage,frames,median_ms,p95_ms
+preprocess_ms,3,2.000,3.000
+inference_ms,3,6.000,7.000
+postprocess_ms,3,1.000,2.000
+stage_sum_ms,3,10.000,11.000
+~~~
