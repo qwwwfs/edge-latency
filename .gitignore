@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.pt
+*.onnx
+*.rknn
+*.bin
+*.mp4
+*.log
+build/
+install/
+logs/
+.vscode/
